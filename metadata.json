@@ -1,0 +1,6 @@
+{
+  "name": "Socionics Personality Test",
+  "description": "Tes kepribadian komprehensif berdasarkan teori Socionics dan dikotomi Filatova dengan visualisasi Model J dan analisis relasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
